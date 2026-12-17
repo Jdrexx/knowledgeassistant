@@ -4,6 +4,8 @@
 
 Upload notes/docs, chunk them, search relevant passages, and answer questions with citations.
 
+[PaperTrail](https://github.com/Jdrexx/papertrail#readme) combines Knowledge Assistant, ArchPlanReview, and ScanExcel in one local document app.
+
 ![rag-demo](screenshots/rag-demo.png)
 
 ## Why this project exists
